@@ -1,1 +1,2 @@
 Once upon a time, there was a coder. They loved working with Git. 
+Once upon a time, there was a coder. They enjoyed solving puzzles. 
